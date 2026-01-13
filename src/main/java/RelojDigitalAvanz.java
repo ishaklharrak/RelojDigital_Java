@@ -1,5 +1,3 @@
-package com.mycompany.relojdigital;
-
 import java.util.ArrayList;
 import java.util.Scanner;
 
